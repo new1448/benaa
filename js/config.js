@@ -16,5 +16,5 @@ export const CONFIG = {
   // يُولَّد بأمر: npx web-push generate-vapid-keys — انظر قسم "الإشعارات" في README.md
   // هذا المفتاح "عام" فقط ولا مشكلة في وضعه هنا؛ المفتاح الخاص (Private Key)
   // يبقى دائماً سرّاً على خادم Supabase فقط (لا يوضع هنا أبداً).
-  VAPID_PUBLIC_KEY: "ضع_مفتاح_VAPID_العام_هنا",
+  VAPID_PUBLIC_KEY: "BJJRbrbXX3735Rc7wujbuZ5QvrkEcF86UGMv31q65vuP-wZEA1DLELJBv4UN-F5MrqCmT6P7Rn96rKjT7Fyxhec",
 };
