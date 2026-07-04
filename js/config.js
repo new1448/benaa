@@ -3,12 +3,12 @@
 // ============================================================
 export const CONFIG = {
   // من: Supabase Dashboard → Settings → API
-  SUPABASE_URL: "https://YOUR-PROJECT-REF.supabase.co",
-  SUPABASE_ANON_KEY: "YOUR-SUPABASE-ANON-KEY",
+  SUPABASE_URL: "https://mwcazhtzycooosfefwsz.supabase.co/rest/v1/",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im13Y2F6aHR6eWNvb29zZmVmd3N6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODMxNzQxNTgsImV4cCI6MjA5ODc1MDE1OH0.rOVYrq9dBC3lo5pQkXca3j3s5fzvEH9uN5z3yVMvjFc",
 
   // رقم الواتساب الافتراضي للدعم (بصيغة دولية بدون + أو صفر البداية)
   // مثال مصر: 201xxxxxxxxx | مثال السعودية: 9665xxxxxxxx
-  WHATSAPP_DEFAULT_NUMBER: "201000000000",
+  WHATSAPP_DEFAULT_NUMBER: "201064526023",
 
   APP_NAME: "رحلة الحياة الزوجية",
 
